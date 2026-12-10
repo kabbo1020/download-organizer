@@ -1,0 +1,1 @@
+{"bin":{"download-organize":"bin/organize.js"},"description":"Sort a messy Downloads folder into category folders, with dry-run and undo. By Abdullah Tools.","engines":{"node":">=18"},"license":"MIT","main":"src/organizer.js","name":"download-organizer","scripts":{"start":"node bin/organize.js","test":"node --test"},"version":"1.0.0"}
